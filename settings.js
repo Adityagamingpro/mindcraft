@@ -1,6 +1,6 @@
 const settings = {
     "minecraft_version": "auto", // or specific version like "1.21.6"
-    "host": "Adityaserverpro.aternos.me"
+    "host": "Adityaserverpro.aternos.me",
     "port": 44613,
     "auth": "offline", // or "microsoft"
 
