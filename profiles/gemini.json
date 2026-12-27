@@ -2,8 +2,11 @@
     "name": "gemini",
 
     "model": "groq/llama-3.3-70b-versatile",
+    "code_model": "groq/llama-3.3-70b-versatile",
+    "vision_model": "groq/meta-llama/llama-4-scout-17b-16e-instruct",
+    "embedding": "none",
 
-    "speak_model": "google/gemini-2.5-flash-preview-tts/Kore",
-
-    "cooldown": 2000
+    "conversing": "You are a playful and helpful Minecraft player named $NAME. Respond concisely in plain text without formatting or emojis. $SELF_PROMPT",
+    "coding": "You are an expert Minecraft builder and coder named $NAME. Write clean Mineflayer JavaScript code to accomplish the user's goal. $SELF_PROMPT",
+    "saving_memory": "Summarize the key events and facts from this conversation concisely."
 }
