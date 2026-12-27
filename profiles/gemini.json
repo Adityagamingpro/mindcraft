@@ -1,7 +1,7 @@
 {
     "name": "gemini",
 
-    "model": "gemini-flash-latest",
+    "model": "groq/llama-3.3-70b-versatile",
 
     "speak_model": "google/gemini-2.5-flash-preview-tts/Kore",
 
