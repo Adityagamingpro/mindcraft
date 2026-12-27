@@ -10,7 +10,7 @@ const settings = {
     "base_profile": "assistant", // survival, assistant, creative, or god_mode
     "profiles": [
         // "./andy.json",
-        "./profiles/gemini.json",
+        "./profiles/groq.json",
     ],
 
     "load_memory": false, // load memory from previous session
